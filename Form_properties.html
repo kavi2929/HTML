@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Form 1</h2>
+    <form action="">
+        F_Name:<input type="text" name="fname" id="" placeholder="Enter your first name" maxlength="10"><br><br>
+        L_Name:<input type="text" name="lname" id="" placeholder="Enter your first name" maxlength="10"><br><br>
+        Password:<input type="password" name="password" id="" required autocomplete="off" maxlength="10" minlength="5"><br><br>
+        City:<input type="text" name="" id="" readonly value="Mumbai"><br><br>
+        <input type="submit" name="" id="">
+    </form><br><br><hr>
+    <h2>Form 2</h2>
+     <form action=""> <!--novalidate attribute is used when all th conditions that ypu have given to the form will be ignored and the form will be save without any restrictions - -->
+        F_Name:<input type="text" name="fname" id="" placeholder="Enter your first name" maxlength="10" formnovalidate><br><br>
+        L_Name:<input type="text" name="lname" id="" placeholder="Enter your first name" maxlength="10"><br><br>
+        Password:<input type="password" name="password" id="" required autocomplete="off" maxlength="10" minlength="5"><br><br>
+        Email:<input type="email" name="email" id="" formnovalidate><br><br><hr>
+        <input type="submit" name="" id="">
+        <input type="reset" name="" id="">
+        <input type="submit" name="" id="" value="Save">
+    </form>
+    <br>
+    <h2>Form 3</h2>
+    <form action="">
+        F_Name:<input type="text" name="fname" id="" placeholder="Enter your first name" maxlength="10" formnovalidate><br><br>
+        L_Name:<input type="text" name="lname" id="" placeholder="Enter your first name" maxlength="10"><br><br>
+        Email:<input type="email" name="email" id="" multiple><br><br><!--multiple atttibute to fill multiple email-->
+        Age:<input type="number" name="" id="" step="1"><!--step is for incrementing the age by step--><br><br>
+        Bio:<textarea name="" id="" rows="6" cols="10" wrap="hard"></textarea><br><br><!--text area tag is for giving big area to write for things like bio, to set its size use rows and col and wrap attribute are hard and soft in hard the content in text area saed as it is and in soft wrap all the content written in one format will be saved in one line-->
+        <label for="male">Male</label>
+            <input type="radio" name="gender" id="male" >
+        </label><br><br>
+        <label for="female">Female</label>
+            <input type="radio" name="gender" id="female">
+        <!--label tag to make words of radio as well clickable-->
+
+        <br><br>
+        <fieldset>
+            <legend><b>Address</b></legend>
+            City:<input type="text" name="" id=""><br><br>
+            Pincode:<input type="number" name="" id="">
+        </fieldset>
+    </form>
+    datalist
+dialog
+optgroup
+meter tag 
+
+</body>
+</html>
